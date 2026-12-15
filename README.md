@@ -4,9 +4,8 @@
   <br />
 <h2 align="center">
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-  I Am Himanshu Jangid (हिमांशु जांगिड़). 
+  I Am Himanshu Jangid
 </h2>
-<h2 align="center"> Founder Of Vedik Cyber Forces </h2>
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Web%20Developer;A%20Computer%20Science%20Engineer;Always%20learning%20new%20things&center=true&width=380&height=45"></a>

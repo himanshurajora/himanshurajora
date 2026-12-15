@@ -24,9 +24,10 @@
 
 - I am a Software Engineer from India.
 - I started my journey in 2017. Came across several technologies along the way.
-- Currently working as a Full Stack web developer at Wisflux Tech Labs, Jaipur.
-- In love NodeJS.
-- Please Checkout my code
+- Currently pursuing a Master's in Digital Transformation at Fachhochschule Dortmund, Germany
+- I speak English, Hindi/Urdu, and German, and also can interpret many indian languages and dialects
+- In love with NodeJS and Python.
+- Please check out my code
 - I work with C, C++, Python, Arduino, C#, HTML, SASS, CSS, JavaScript, Java, TypeScript, Firebase, NodeJS, React, Angular.
 
 Here's <a href="https://himanshujangid.com">My Portfolio</a> and <a href="https://www.jiocloud.com/s/?t=MQacwhLNYXsnrVPc&s=a9">My Resume</a>

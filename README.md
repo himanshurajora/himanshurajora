@@ -38,8 +38,8 @@ Here's <a href="https://himanshujangid.com">My Portfolio</a> and <a href="https:
 
 <p align="center">
   <a href="https://www.github.com/himanshurajora"><img alt="GitHub" title="GitHub" src="https://img.shields.io/badge/-GitHub-black?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/himanshu-jangid-5a334a196/"><img alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=LinkedIn&logoColor=white"/></a>
-  <a href="https://stackoverflow.com/users/15781928/himanshu-jangidy"><img alt="StackOverflow" title="StackOverflow" src="https://img.shields.io/badge/-stackoverflow-orange?style=for-the-badge&logo=stackoverflow&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/himanshurajora/"><img alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=LinkedIn&logoColor=white"/></a>
+  <a href="https://stackoverflow.com/users/15781928/himanshu-jangid"><img alt="StackOverflow" title="StackOverflow" src="https://img.shields.io/badge/-stackoverflow-orange?style=for-the-badge&logo=stackoverflow&logoColor=white"/></a>
   <a href="https://www.instagram.com/himy.in/">
   <img alt="Himanshu Jangid's Instagram" title="Instagram" src="https://img.shields.io/badge/-instagram-pink?style=for-the-badge&logo=instagram&logoColor=white" /></a>
     <a href="https://www.reddit.com/user/himanshurajora">

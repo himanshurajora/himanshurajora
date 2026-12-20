@@ -1,60 +1,41 @@
-<div align="center">
-  <img src="./gitbg-1.jpg" style="max-width: 100%;" alt="Welcome to my Github Profile" />
-</div>
-  <br />
-<h2 align="center">
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-  I Am Himanshu Jangid
-</h2>
+<p align="center"><img src="./assets/banner-v2.svg" width="100%" alt="@himanshurajora"/></p>
+
+<p align="center"><img src="./assets/intro-v2.svg" width="100%" alt="Himanshu Jangid: 7 npm packages, 3 Rust crates, 4 PRs in roadmap.sh, 40k+ Stack Overflow views, winner Softtech Hack 2021, founded Vedik Cyber Forces"/></p>
 
 <p align="center">
-  <a href="https://github.com/himanshurajora">
-    <img alt="followers" title="Follow me on Github" src="https://img.shields.io/github/followers/himanshurajora?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Follow"/></a>
+  <a href="https://himanshujangid.com"><img alt="Portfolio" src="https://img.shields.io/badge/himanshujangid.com-383838?style=for-the-badge&logo=googlechrome&logoColor=F9E423"/></a>
+  <a href="https://www.linkedin.com/in/himanshurajora/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-FF3D00?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://dev.to/himanshurajora"><img alt="dev.to" src="https://img.shields.io/badge/dev.to-FF7A1A?style=for-the-badge&logo=devdotto&logoColor=white"/></a>
+  <a href="https://stackoverflow.com/a/70487521"><img alt="Stack Overflow" src="https://img.shields.io/badge/Stack_Overflow-FFB020?style=for-the-badge&logo=stackoverflow&logoColor=383838"/></a>
+  <a href="mailto:himanshujhar@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-F9E423?style=for-the-badge&logo=gmail&logoColor=383838"/></a>
 </p>
-<p align="center">
-<a align="center" href="https://www.buymeacoffee.com/himanshurajora" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
-</p>
 
----
-### About me
+<img src="./assets/h-work-v2.svg" width="100%" alt="What I've worked on"/>
+<img src="./assets/work-v2.svg" width="100%" alt="Industrial data, ad-tech analytics, AI tooling"/>
 
-- I am a Software Engineer from India.
-- I started my journey in 2017. Came across several technologies along the way.
-- Currently pursuing a Master's in Digital Transformation at Fachhochschule Dortmund, Germany
-- I speak English, Hindi/Urdu, and German, and also can interpret many indian languages and dialects
-- In love with NodeJS and Python.
-- Please check out my code
-- I work with C, C++, Python, Arduino, C#, HTML, SASS, CSS, JavaScript, Java, TypeScript, Firebase, NodeJS, React, Angular.
+<sub>Links: <a href="https://github.com/kamranahmedse/developer-roadmap/pulls?q=author%3Ahimanshurajora">my roadmap.sh PRs</a> · <a href="https://github.com/vedikcyberforces">Vedik Cyber Forces</a></sub>
 
-Here's <a href="https://himanshujangid.com">My Portfolio</a> and <a href="https://www.jiocloud.com/s/?t=MQacwhLNYXsnrVPc&s=a9">My Resume</a>
-
-<hr/>
-
-![Animation1](./anim1.gif)
-
-## 🙋‍♂️ Connect with me
-
-<!-- Badges template - https://github.com/badges/shields -->
+<img src="./assets/h-stack-v2.svg" width="100%" alt="My stack"/>
 
 <p align="center">
-  <a href="https://www.github.com/himanshurajora"><img alt="GitHub" title="GitHub" src="https://img.shields.io/badge/-GitHub-black?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/himanshurajora/"><img alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=LinkedIn&logoColor=white"/></a>
-  <a href="https://stackoverflow.com/users/15781928/himanshu-jangid"><img alt="StackOverflow" title="StackOverflow" src="https://img.shields.io/badge/-stackoverflow-orange?style=for-the-badge&logo=stackoverflow&logoColor=white"/></a>
-  <a href="https://www.instagram.com/himy.in/">
-  <img alt="Himanshu Jangid's Instagram" title="Instagram" src="https://img.shields.io/badge/-instagram-pink?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-    <a href="https://www.reddit.com/user/himanshurajora">
-  <img alt="Himanshu Jangid's Reddit" title="Reddit" src="https://img.shields.io/badge/-reddit-red?style=for-the-badge&logo=reddit&logoColor=white" /></a>
-  <a href="https://www.grepper.com/profile/himanshu-jangid"><img alt="Himanshu Jangid's Grepper" title="Code Grepper" src="https://img.shields.io/badge/-grepper-purple?style=for-the-badge&logo=codegrepper&logoColor=white" /> </a>
-    <a href="https://himanshurajora.gumroad.com/">
-    <img alt="followers" title="Follow me on Github" src="https://img.shields.io/badge/-💻-22ff22?color=22ff22&labelColor=55ff55&style=for-the-badge&logo=coffee&label=Buy My Products"/></a>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-383838?style=for-the-badge&logo=typescript&logoColor=F9E423"/>
+  <img alt="Python" src="https://img.shields.io/badge/Python-383838?style=for-the-badge&logo=python&logoColor=F9E423"/>
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-383838?style=for-the-badge&logo=rust&logoColor=F9E423"/>
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-383838?style=for-the-badge&logo=postgresql&logoColor=F9E423"/>
+  <img alt="React" src="https://img.shields.io/badge/React-383838?style=for-the-badge&logo=react&logoColor=FF7A1A"/>
+  <img alt="Angular" src="https://img.shields.io/badge/Angular-383838?style=for-the-badge&logo=angular&logoColor=FF7A1A"/>
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-383838?style=for-the-badge&logo=nodedotjs&logoColor=FF7A1A"/>
+  <img alt="NestJS" src="https://img.shields.io/badge/NestJS-383838?style=for-the-badge&logo=nestjs&logoColor=FF7A1A"/>
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-383838?style=for-the-badge&logo=postgresql&logoColor=FF3D00"/>
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-383838?style=for-the-badge&logo=docker&logoColor=FF3D00"/>
+  <img alt="Arch Linux" src="https://img.shields.io/badge/Arch_Linux-383838?style=for-the-badge&logo=archlinux&logoColor=FF3D00"/>
 </p>
-<br>
 
-## 🔥 Streak stats
+<img src="./assets/h-writing-v2.svg" width="100%" alt="Things I wrote"/>
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-    <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="himanshurajora's streak" src="https://github-readme-streak-stats.herokuapp.com/?user=himanshurajora&theme=monokai-metallian&hide_border=true"/>
-  </a>
-</p>
-<hr/>
+- 💡 [The Hundred Things Principle](https://dev.to/himanshurajora/the-hundred-things-principle-37o3)
+- 🔥 [The programming passion is melting](https://dev.to/himanshurajora/the-programming-passion-is-melting-2jeb)
+- 🧭 [Six projects every software engineer should build](https://himanshujangid.com/blogs/se-essential-projects.html)
+- 🤝 [I built a platform to help developers find open-source projects that need contributors](https://dev.to/himanshurajora/i-built-a-platform-to-help-developers-find-open-source-projects-that-need-contributors-2e54)
+- ⚙️ [The `yield` keyword in JavaScript, with real use cases](https://dev.to/himanshurajora/yield-keyword-javascript-with-real-life-use-casesmd-1hbj)
+

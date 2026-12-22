@@ -1,3 +1,5 @@
+<p align="center"><img src="./assets/banner-v2.svg" width="100%" alt="@himanshurajora"/></p>
+
 ### Himanshu Jangid
 
 Full-stack and data engineer, studying for an M.Sc. at FH Dortmund. Building things since 2017.
